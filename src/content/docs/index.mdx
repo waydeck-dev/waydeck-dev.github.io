@@ -1,0 +1,63 @@
+---
+title: waydeck — Build Your Own Cloud Gaming Platform
+description: A headless Wayland (Smithay) game streaming server for Linux — no monitor required, HDR10 ready, native resolution & refresh rate, compatible with Moonlight.
+template: splash
+hero:
+  title: Build Your Own Cloud Gaming Platform
+  tagline: Headless Wayland game streaming server for Linux. Zero-copy Vulkan encoding, end-to-end HDR10, isolated audio & gamepad, and full Moonlight compatibility.
+  image:
+    file: ../../assets/waydeck-logo.svg
+    alt: waydeck logo
+  actions:
+    - text: Get Started
+      link: /guides/getting-started/
+      icon: right-arrow
+    - text: Explore Features
+      link: /features/overview/
+      icon: open-book
+      variant: secondary
+    - text: GitHub Releases
+      link: https://github.com/waydeck-dev/waydeck/releases
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import demoIphone from '../../assets/demo-iphone.jpg';
+import demoMacbook from '../../assets/demo-macbook.jpg';
+
+## Live Demos
+
+<div class="demo-gallery">
+  <figure class="demo-card">
+    <img src={demoIphone.src} alt="Streaming Genshin Impact full screen on iPhone" />
+    <figcaption><strong>iPhone</strong> — Full-screen game streaming at native aspect ratio</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoMacbook.src} alt="Streaming Arch Linux KDE Plasma desktop on MacBook Air" />
+    <figcaption><strong>MacBook Air</strong> — Native-resolution Linux desktop &amp; gaming session</figcaption>
+  </figure>
+</div>
+
+## Why waydeck?
+
+<CardGrid stagger>
+  <Card title="No Monitor Required" icon="laptop">
+    Powered by a headless Smithay Wayland + XWayland compositor with zero-copy DMA-BUF (`linux-dmabuf-v1` / `linux-drm-syncobj-v1`). Your host desktop stays completely undisturbed.
+  </Card>
+  <Card title="End-to-End HDR10 & Color Management" icon="sun">
+    Implements Wayland `wp_color_manager_v1` (SDR, HDR10 PQ, Windows scRGB, HLG) with 10-bit P010 GPU encoding and live Moonlight `PTYPE_HDR_INFO` metadata signaling.
+  </Card>
+  <Card title="Native Resolution & WAN Ready" icon="rocket">
+    Automatically matches client resolution and refresh rate (or tuning presets), with Vulkan/VAAPI hardware encoding, adaptive bitrate (ABR), and congestion guards.
+  </Card>
+  <Card title="Moonlight Compatible" icon="puzzle">
+    Works out of the box with Moonlight on macOS, Windows, Linux, iOS, Android, and TV — complete with mDNS discovery, custom box-art covers, and FEC.
+  </Card>
+  <Card title="Isolated Audio & Input" icon="setting">
+    Dedicated PipeWire + Opus virtual sink (`waydeck-sink`), virtual Xbox 360 gamepad with `FF_RUMBLE`, `bwrap` host gamepad isolation, and automatic cursor hiding.
+  </Card>
+  <Card title="Embedded WebUI & Plugins" icon="document">
+    Single-file Vue 3 console (`http://127.0.0.1:47990/`) for PIN pairing, live telemetry, tuning, hot-reloadable apps, and one-click desktop plugins.
+  </Card>
+</CardGrid>

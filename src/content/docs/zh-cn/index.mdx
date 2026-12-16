@@ -1,0 +1,63 @@
+---
+title: waydeck — 搭建你自己的云游戏平台
+description: 基于 Wayland (Smithay) 的 Linux 无头游戏串流服务端 —— 无需显示器，支持端到端 HDR10，适配任意设备原生分辨率与刷新率，兼容 Moonlight 客户端。
+template: splash
+hero:
+  title: 搭建你自己的云游戏平台
+  tagline: 基于 Wayland 协议的 Linux 无头游戏串流服务端。零拷贝 Vulkan 硬编、端到端 HDR10、音视频与手柄隔离，原生兼容全平台 Moonlight 客户端。
+  image:
+    file: ../../../assets/waydeck-logo.svg
+    alt: waydeck 徽标
+  actions:
+    - text: 快速上手
+      link: /zh-cn/guides/getting-started/
+      icon: right-arrow
+    - text: 特性详解
+      link: /zh-cn/features/overview/
+      icon: open-book
+      variant: secondary
+    - text: 下载 Release
+      link: https://github.com/waydeck-dev/waydeck/releases
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import demoIphone from '../../../assets/demo-iphone.jpg';
+import demoMacbook from '../../../assets/demo-macbook.jpg';
+
+## 实拍效果
+
+<div class="demo-gallery">
+  <figure class="demo-card">
+    <img src={demoIphone.src} alt="iPhone 全屏串流游戏画面" />
+    <figcaption><strong>iPhone</strong> — 原生比例全屏游戏串流实拍</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoMacbook.src} alt="MacBook Air 原生分辨率串流 Arch Linux KDE Plasma 桌面" />
+    <figcaption><strong>MacBook Air</strong> — 原生分辨率 Linux 桌面与游戏会话</figcaption>
+  </figure>
+</div>
+
+## 核心亮点
+
+<CardGrid stagger>
+  <Card title="无需物理显示器" icon="laptop">
+    基于 Smithay 的无头 Wayland + XWayland 合成器，支持零拷贝 DMA-BUF（`linux-dmabuf-v1` / `linux-drm-syncobj-v1`），完全隔离且不干扰宿主机桌面。
+  </Card>
+  <Card title="端到端 HDR10 与色彩管理" icon="sun">
+    完整实现 Wayland `wp_color_manager_v1`（SDR、HDR10 PQ、Windows scRGB、HLG），配合 10-bit P010 GPU 硬编与实时 Moonlight HDR 元数据信令。
+  </Card>
+  <Card title="自适应分辨率与弱网优化" icon="rocket">
+    自动适配任意设备原生分辨率与刷新率（或调优预设），支持 Vulkan / VAAPI 硬件编码、自适应码率（ABR）与 WAN 抗抖动保护。
+  </Card>
+  <Card title="兼容 Moonlight 客户端" icon="puzzle">
+    开箱即用支持 macOS、Windows、Linux、iOS、Android 与电视端 Moonlight，内置 mDNS 局域网发现、自定义封面生成与 FEC 抗丢包。
+  </Card>
+  <Card title="音频与外设安全隔离" icon="setting">
+    独立 PipeWire + Opus 虚拟音频（`waydeck-sink`）、支持 `FF_RUMBLE` 震动的虚拟 Xbox 360 手柄、`bwrap` 宿主机手柄隔离与软件光标自动隐藏。
+  </Card>
+  <Card title="内置 WebUI 与插件体系" icon="document">
+    内嵌单文件 Vue 3 管理后台（`http://127.0.0.1:47990/`），支持 PIN 配对、实时遥测、参数调优、应用热加载与桌面插件一键安装。
+  </Card>
+</CardGrid>
