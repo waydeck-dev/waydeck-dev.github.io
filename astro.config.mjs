@@ -57,6 +57,30 @@ export default defineConfig({
 					],
 				},
 				{
+					label: 'Usage Scenarios',
+					translations: { 'zh-CN': '使用场景' },
+					items: [
+						{
+							label: 'Steam',
+							slug: 'guides/scenarios/steam',
+						},
+						{
+							label: 'Lutris',
+							slug: 'guides/scenarios/lutris',
+						},
+						{
+							label: 'Standalone KDE Desktop',
+							translations: { 'zh-CN': '独立 KDE 桌面' },
+							slug: 'guides/scenarios/kde-desktop',
+						},
+						{
+							label: 'Current Desktop Streaming',
+							translations: { 'zh-CN': '当前桌面串流' },
+							slug: 'guides/scenarios/current-desktop',
+						},
+					],
+				},
+				{
 					label: 'Features & Architecture',
 					translations: { 'zh-CN': '特性与架构' },
 					items: [
@@ -86,10 +110,31 @@ export default defineConfig({
 							translations: { 'zh-CN': 'CLI 命令、端口与目录' },
 							slug: 'reference/cli-and-ports',
 						},
+					],
+				},
+				{
+					label: 'Troubleshooting',
+					translations: { 'zh-CN': '问题排查' },
+					items: [
 						{
-							label: 'Troubleshooting & Permissions',
-							translations: { 'zh-CN': '权限与常见问题排查' },
-							slug: 'reference/troubleshooting',
+							label: 'Common Issues',
+							translations: { 'zh-CN': '常见问题' },
+							slug: 'troubleshooting',
+						},
+						{
+							label: 'Permissions & Ports',
+							translations: { 'zh-CN': '权限与端口' },
+							slug: 'troubleshooting/permissions-and-ports',
+						},
+						{
+							label: 'sched-ext Scheduling',
+							translations: { 'zh-CN': 'sched-ext 调度策略' },
+							slug: 'troubleshooting/sched-ext',
+						},
+						{
+							label: 'Scenario Usage Pitfalls',
+							translations: { 'zh-CN': '场景使用注意' },
+							slug: 'troubleshooting/scenario-pitfalls',
 						},
 					],
 				},

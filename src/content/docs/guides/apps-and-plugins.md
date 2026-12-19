@@ -15,7 +15,7 @@ waydeck-server list-apps
 
 ## Plugin System
 
-Desktop environments and standalone session launchers (such as nested KDE Plasma via `waydeck-plugin-kde`) are packaged as Waydeck plugins.
+Desktop environments and standalone session launchers (such as nested KDE Plasma via `waydeck-plugin-kde`) are packaged as Waydeck plugins. See [Standalone KDE Desktop](/guides/scenarios/kde-desktop/) for installation and usage.
 
 - **WebUI**: Open the **Plugins** tab to browse the online registry, install/uninstall plugins, and launch them directly.
 - **CLI**:

@@ -25,8 +25,10 @@ hero:
 import { Card, CardGrid } from '@astrojs/starlight/components';
 import demoIphone from '../../../assets/demo-iphone.jpg';
 import demoMacbook from '../../../assets/demo-macbook.jpg';
-
-## 实拍效果
+import demoIphoneOsdDesktop from '../../../assets/demo-iphone-osd-desktop.png';
+import demoIphoneSteamGamepad from '../../../assets/demo-iphone-steam-gamepad.jpg';
+import demoIphoneCyberpunkGamepad from '../../../assets/demo-iphone-cyberpunk-gamepad.jpg';
+import demoOsdControlPanel from '../../../assets/demo-osd-control-panel.jpg';
 
 <div class="demo-gallery">
   <figure class="demo-card">
@@ -37,6 +39,22 @@ import demoMacbook from '../../../assets/demo-macbook.jpg';
     <img src={demoMacbook.src} alt="MacBook Air 原生分辨率串流 Arch Linux KDE Plasma 桌面" />
     <figcaption><strong>MacBook Air</strong> — 原生分辨率 Linux 桌面与游戏会话</figcaption>
   </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneOsdDesktop.src} alt="iPhone 串流桌面会话并显示浮动控制条" />
+    <figcaption><strong>iPhone + 桌面</strong> — 串流中的完整桌面工作流与画面内浮动控制条</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneSteamGamepad.src} alt="iPhone 连接手柄，串流画面中显示 Steam 游戏库" />
+    <figcaption><strong>iPhone + 手柄</strong> — 串流会话中的 Steam 游戏库，可用手柄直接浏览并启动游戏</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneCyberpunkGamepad.src} alt="iPhone 连接手柄，通过 Moonlight 全屏运行赛博朋克 2077" />
+    <figcaption><strong>iPhone + 手柄</strong> — 通过 Moonlight 全屏运行《赛博朋克 2077》，展示真实游戏串流与手柄操控</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoOsdControlPanel.src} alt="游戏中显示 Waydeck 串流控制侧栏，可实时调节串流参数" />
+    <figcaption><strong>游戏内 OSD</strong> — 独立控制侧栏实时调整串流策略、分辨率与虚拟键盘，并可开启屏幕顶部精简信息</figcaption>
+  </figure>
 </div>
 
 ## 核心亮点
@@ -44,6 +62,9 @@ import demoMacbook from '../../../assets/demo-macbook.jpg';
 <CardGrid stagger>
   <Card title="无需物理显示器" icon="laptop">
     基于 Smithay 的无头 Wayland + XWayland 合成器，支持零拷贝 DMA-BUF（`linux-dmabuf-v1` / `linux-drm-syncobj-v1`），完全隔离且不干扰宿主机桌面。
+  </Card>
+  <Card title="保留远程桌面功能" icon="laptop">
+    安装 Waydeck 不会替换已有的远程桌面方案；原有远程桌面工具仍可正常使用，Waydeck 只在独立的无头会话中提供游戏串流。
   </Card>
   <Card title="端到端 HDR10 与色彩管理" icon="sun">
     完整实现 Wayland `wp_color_manager_v1`（SDR、HDR10 PQ、Windows scRGB、HLG），配合 10-bit P010 GPU 硬编与实时 Moonlight HDR 元数据信令。

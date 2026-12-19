@@ -1,6 +1,6 @@
 ---
-title: Troubleshooting & Permissions
-description: Common setup issues including /dev/uinput, Vulkan encode nodes, and firewall ports.
+title: Permissions & Ports
+description: Check /dev/uinput access, Vulkan encode readiness, and firewall ports for Waydeck.
 ---
 
 ## `/dev/uinput` Permissions (Virtual Gamepad)

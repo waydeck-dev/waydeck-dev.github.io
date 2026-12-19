@@ -15,7 +15,7 @@ waydeck-server list-apps
 
 ## 插件体系
 
-嵌套桌面环境或独立会话启动器（例如基于 `waydeck-plugin-kde` 的隔离 KDE Plasma 桌面）以插件形式提供：
+嵌套桌面环境或独立会话启动器（例如基于 `waydeck-plugin-kde` 的隔离 KDE Plasma 桌面）以插件形式提供，安装与使用见[独立 KDE 桌面](/zh-cn/guides/scenarios/kde-desktop/)：
 
 - **WebUI**：在 **插件（Plugins）** 标签页浏览在线仓库，一键安装、卸载或启动插件。
 - **命令行**：

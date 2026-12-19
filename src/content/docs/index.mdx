@@ -25,8 +25,10 @@ hero:
 import { Card, CardGrid } from '@astrojs/starlight/components';
 import demoIphone from '../../assets/demo-iphone.jpg';
 import demoMacbook from '../../assets/demo-macbook.jpg';
-
-## Live Demos
+import demoIphoneOsdDesktop from '../../assets/demo-iphone-osd-desktop.png';
+import demoIphoneSteamGamepad from '../../assets/demo-iphone-steam-gamepad.jpg';
+import demoIphoneCyberpunkGamepad from '../../assets/demo-iphone-cyberpunk-gamepad.jpg';
+import demoOsdControlPanel from '../../assets/demo-osd-control-panel.jpg';
 
 <div class="demo-gallery">
   <figure class="demo-card">
@@ -37,6 +39,22 @@ import demoMacbook from '../../assets/demo-macbook.jpg';
     <img src={demoMacbook.src} alt="Streaming Arch Linux KDE Plasma desktop on MacBook Air" />
     <figcaption><strong>MacBook Air</strong> — Native-resolution Linux desktop &amp; gaming session</figcaption>
   </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneOsdDesktop.src} alt="iPhone streaming a desktop session with the floating control overlay visible" />
+    <figcaption><strong>iPhone + desktop</strong> — Streamed desktop workflow with the in-stream floating control overlay</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneSteamGamepad.src} alt="iPhone with a gamepad showing a Steam game library in the streamed session" />
+    <figcaption><strong>iPhone + gamepad</strong> — Steam game library in the streamed session, ready to launch with gamepad input</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoIphoneCyberpunkGamepad.src} alt="iPhone with a gamepad running Cyberpunk 2077 full screen over Moonlight" />
+    <figcaption><strong>iPhone + gamepad</strong> — Cyberpunk 2077 running full-screen over Moonlight with real gameplay and gamepad control</figcaption>
+  </figure>
+  <figure class="demo-card">
+    <img src={demoOsdControlPanel.src} alt="In-game Waydeck OSD control panel for live streaming settings" />
+    <figcaption><strong>In-game OSD</strong> — Adjust strategy, resolution and the virtual keyboard live, with an optional compact top HUD</figcaption>
+  </figure>
 </div>
 
 ## Why waydeck?
@@ -44,6 +62,9 @@ import demoMacbook from '../../assets/demo-macbook.jpg';
 <CardGrid stagger>
   <Card title="No Monitor Required" icon="laptop">
     Powered by a headless Smithay Wayland + XWayland compositor with zero-copy DMA-BUF (`linux-dmabuf-v1` / `linux-drm-syncobj-v1`). Your host desktop stays completely undisturbed.
+  </Card>
+  <Card title="Remote Desktop Keeps Working" icon="laptop">
+    Installing Waydeck does not replace your existing remote desktop setup. Your usual remote desktop tools still work, while Waydeck runs game streams in an isolated headless session.
   </Card>
   <Card title="End-to-End HDR10 & Color Management" icon="sun">
     Implements Wayland `wp_color_manager_v1` (SDR, HDR10 PQ, Windows scRGB, HLG) with 10-bit P010 GPU encoding and live Moonlight `PTYPE_HDR_INFO` metadata signaling.

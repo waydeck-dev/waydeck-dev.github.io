@@ -20,7 +20,7 @@ description: How to pair Moonlight clients via WebUI or CLI and configure stream
      ```bash
      waydeck-server moonlight-pin <PIN>
      ```
-3. Pick an app (e.g. Steam Big Picture, Lutris, or a desktop session) and start streaming.
+3. Pick an app and start streaming. See the usage scenarios for [Steam](/guides/scenarios/steam/), [Lutris](/guides/scenarios/lutris/), a [standalone KDE desktop](/guides/scenarios/kde-desktop/), or [current desktop streaming](/guides/scenarios/current-desktop/).
 
 ## Tuning & Rate Control
 

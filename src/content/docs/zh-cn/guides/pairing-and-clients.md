@@ -20,7 +20,7 @@ description: 如何通过 WebUI 或命令行完成 Moonlight 设备配对及串�
      ```bash
      waydeck-server moonlight-pin <PIN>
      ```
-3. 选择应用（如 Steam Big Picture、Lutris 或桌面会话）即可开始游玩。
+3. 选择应用即可开始游玩。使用说明见 [Steam](/zh-cn/guides/scenarios/steam/)、[Lutris](/zh-cn/guides/scenarios/lutris/)、[独立 KDE 桌面](/zh-cn/guides/scenarios/kde-desktop/)或[当前桌面串流](/zh-cn/guides/scenarios/current-desktop/)。
 
 ## 画质与码控调优
 

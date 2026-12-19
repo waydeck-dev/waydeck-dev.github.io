@@ -1,6 +1,6 @@
 ---
-title: 权限与常见问题排查
-description: 处理 /dev/uinput 权限、GPU 编码节点检测与防火墙端口放行。
+title: 权限与端口
+description: 检查 /dev/uinput 权限、GPU 编码节点状态与防火墙端口放行。
 ---
 
 ## `/dev/uinput` 权限（虚拟手柄）
