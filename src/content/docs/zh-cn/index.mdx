@@ -4,7 +4,7 @@ description: 基于 Wayland (Smithay) 的 Linux 无头游戏串流服务端 —�
 template: splash
 hero:
   title: 搭建你自己的云游戏平台
-  tagline: '基于 Wayland 协议的 Linux 无头游戏串流服务端。零拷贝 Vulkan 硬编、端到端 HDR10、音视频与手柄隔离，原生兼容全平台 Moonlight 客户端。<br /><span style="font-size:0.75em;opacity:0.85;">传统串流方案都在拼命“把屏幕抓得更快”，而 waydeck 直接把“抓屏”从管线里删掉了。通过无头合成器直接接管游戏显存缓冲，实现全程零拷贝、同卡硬编与渲染锁相。原生适配 Moonlight 客户端，零侵入、不改游戏、反作弊安全，带来近乎本地游玩的毫秒级串流体验。</span>'
+  tagline: '基于 Wayland 协议的 Linux 无头游戏串流服务端。零拷贝 Vulkan 硬编、端到端 HDR10、音视频与手柄隔离，原生兼容全平台 Moonlight 客户端。<br /><span style="font-size:0.75em;opacity:0.85;">传统串流方案都在拼命“把屏幕抓得更快”，而 waydeck 直接把“抓屏”从管线里删掉了。通过无头合成器直接接管游戏显存缓冲，实现全程零拷贝、同卡硬编与渲染锁相。原生适配 Moonlight 客户端，零侵入、不改游戏、反作弊安全，带来近乎本地游玩的毫秒级串流体验。</span><br /><span class="hero-distros" aria-label="支持的 Linux 发行版"><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/archlinux.svg" alt="Arch Linux" width="34" height="34" /></span><span class="hero-distro-name">Arch Linux</span></a><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/steam.svg" alt="SteamOS" width="34" height="34" /></span><span class="hero-distro-name">SteamOS</span></a><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/cachyos.svg" alt="CachyOS" width="34" height="34" /></span><span class="hero-distro-name">CachyOS</span></a><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/ubuntu.svg" alt="Ubuntu" width="34" height="34" /></span><span class="hero-distro-name">Ubuntu</span></a><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/fedora.svg" alt="Fedora" width="34" height="34" /></span><span class="hero-distro-name">Fedora</span></a><a class="hero-distro" href="/zh-cn/guides/distro-support/"><span class="hero-distro-logo"><img src="/distros/debian.svg" alt="Debian" width="34" height="34" /></span><span class="hero-distro-name">Debian</span></a></span>'
   image:
     file: ../../../assets/waydeck-logo.svg
     alt: waydeck 徽标
@@ -23,6 +23,7 @@ hero:
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
 import demoIphone from '../../../assets/demo-iphone.jpg';
 import demoMacbook from '../../../assets/demo-macbook.jpg';
 import demoIphoneOsdDesktop from '../../../assets/demo-iphone-osd-desktop.png';
@@ -32,27 +33,27 @@ import demoOsdControlPanel from '../../../assets/demo-osd-control-panel.jpg';
 
 <div class="demo-gallery">
   <figure class="demo-card">
-    <img src={demoIphone.src} alt="iPhone 全屏串流游戏画面" />
+    <Image src={demoIphone} alt="iPhone 全屏串流游戏画面" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>iPhone</strong> — 原生比例全屏游戏串流实拍</figcaption>
   </figure>
   <figure class="demo-card">
-    <img src={demoMacbook.src} alt="MacBook Air 原生分辨率串流 Arch Linux KDE Plasma 桌面" />
+    <Image src={demoMacbook} alt="MacBook Air 原生分辨率串流 Arch Linux KDE Plasma 桌面" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>MacBook Air</strong> — 原生分辨率 Linux 桌面与游戏会话</figcaption>
   </figure>
   <figure class="demo-card">
-    <img src={demoIphoneOsdDesktop.src} alt="iPhone 串流桌面会话并显示浮动控制条" />
+    <Image src={demoIphoneOsdDesktop} alt="iPhone 串流桌面会话并显示浮动控制条" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>iPhone + 桌面</strong> — 串流中的完整桌面工作流与画面内浮动控制条</figcaption>
   </figure>
   <figure class="demo-card">
-    <img src={demoIphoneSteamGamepad.src} alt="iPhone 连接手柄，串流画面中显示 Steam 游戏库" />
+    <Image src={demoIphoneSteamGamepad} alt="iPhone 连接手柄，串流画面中显示 Steam 游戏库" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>iPhone + 手柄</strong> — 串流会话中的 Steam 游戏库，可用手柄直接浏览并启动游戏</figcaption>
   </figure>
   <figure class="demo-card">
-    <img src={demoIphoneCyberpunkGamepad.src} alt="iPhone 连接手柄，通过 Moonlight 全屏运行赛博朋克 2077" />
+    <Image src={demoIphoneCyberpunkGamepad} alt="iPhone 连接手柄，通过 Moonlight 全屏运行赛博朋克 2077" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>iPhone + 手柄</strong> — 通过 Moonlight 全屏运行《赛博朋克 2077》，展示真实游戏串流与手柄操控</figcaption>
   </figure>
   <figure class="demo-card">
-    <img src={demoOsdControlPanel.src} alt="游戏中显示 Waydeck 串流控制侧栏，可实时调节串流参数" />
+    <Image src={demoOsdControlPanel} alt="游戏中显示 Waydeck 串流控制侧栏，可实时调节串流参数" widths={[360, 540, 720, 1080]} sizes="(max-width: 600px) 82vw, (max-width: 1000px) 46vw, 360px" format="webp" loading="lazy" decoding="async" />
     <figcaption><strong>游戏内 OSD</strong> — 独立控制侧栏实时调整串流策略、分辨率与虚拟键盘，并可开启屏幕顶部精简信息</figcaption>
   </figure>
 </div>

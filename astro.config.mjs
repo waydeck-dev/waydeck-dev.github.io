@@ -34,6 +34,12 @@ export default defineConfig({
 				baseUrl: 'https://github.com/waydeck-dev/waydeck-dev.github.io/edit/main/',
 			},
 			customCss: ['./src/styles/custom.css'],
+			head: [
+				{
+					tag: 'script',
+					attrs: { src: '/mobile.js', defer: true },
+				},
+			],
 			sidebar: [
 				{
 					label: 'Start Here',
@@ -43,6 +49,11 @@ export default defineConfig({
 							label: 'Installation & Quick Start',
 							translations: { 'zh-CN': '安装与快速上手' },
 							slug: 'guides/getting-started',
+						},
+						{
+							label: 'Distro Support',
+							translations: { 'zh-CN': '发行版适配' },
+							slug: 'guides/distro-support',
 						},
 						{
 							label: 'Pairing & Moonlight Clients',
@@ -88,6 +99,11 @@ export default defineConfig({
 							label: 'Feature Overview',
 							translations: { 'zh-CN': '核心特性详解' },
 							slug: 'features/overview',
+						},
+						{
+							label: 'In-Stream Control Panel (OSD)',
+							translations: { 'zh-CN': '串流参数调整工具框（OSD）' },
+							slug: 'features/stream-control-panel',
 						},
 						{
 							label: 'HDR10 & Color Management',

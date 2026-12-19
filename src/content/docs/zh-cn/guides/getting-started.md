@@ -5,11 +5,17 @@ description: 通过预编译发行版包或源码编译安装 waydeck，并启�
 
 ## 1. 安装预编译安装包
 
-前往 [GitHub Releases](https://github.com/waydeck-dev/waydeck/releases) 下载对应发行版安装包：
+前往 [GitHub Releases](https://github.com/waydeck-dev/waydeck/releases) 下载对应发行版安装包。**Arch Linux、SteamOS、CachyOS 为第一优先级**，每个版本都会优先在这三个发行版上构建与验证，也可通过静态 Pacman 源或 AUR 安装，详见 [发行版适配](/zh-cn/guides/distro-support/)。
 
-- **Arch Linux**：
+- **Arch Linux / CachyOS**（原生 Pacman 包）：
   ```bash
   sudo pacman -U ./waydeck-*.pkg.tar.zst
+  ```
+- **SteamOS**（使用同一 Arch 安装包，需先临时解除只读根文件系统）：
+  ```bash
+  sudo steamos-readonly disable
+  sudo pacman -U ./waydeck-*.pkg.tar.zst
+  sudo steamos-readonly enable
   ```
 - **Debian / Ubuntu**：
   ```bash

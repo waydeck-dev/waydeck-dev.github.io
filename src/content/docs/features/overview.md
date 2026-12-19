@@ -30,3 +30,9 @@ description: Comprehensive overview of all implemented capabilities in waydeck v
 ## 5. Embedded WebUI
 
 - **Single-File Vue 3 Console**: Compiled directly into `waydeck-server` (`http://127.0.0.1:47990/`) with **Overview**, **Pairing**, **Tuning**, **Apps**, and **Plugins** tabs.
+
+## 6. In-Stream Control Panel (OSD)
+
+- **Tune Without Leaving the Game**: An edge-docked floating button opens a full-height side panel to switch stream strategy (quality / balanced / smooth) and resolution presets (native / 1080p / 860p / 720p), with live bitrate, resolution, refresh rate, host pipeline latency, and network quality.
+- **Virtual Keyboard & Compact HUD**: A QWERTY on-screen keyboard injects keys into the focused window; an optional top-center single-line HUD shows bitrate, latency, FPS, and network level.
+- **Client-Agnostic**: Composited into video frames by the server (Vulkan encoder backend), so any stock Moonlight client works with no plugin. See [In-Stream Control Panel (OSD)](/features/stream-control-panel/).

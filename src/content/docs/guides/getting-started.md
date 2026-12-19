@@ -5,11 +5,17 @@ description: Install waydeck via prebuilt Linux packages or build from source, a
 
 ## 1. Install Prebuilt Packages
 
-Download the latest release assets from [GitHub Releases](https://github.com/waydeck-dev/waydeck/releases):
+Download the latest release assets from [GitHub Releases](https://github.com/waydeck-dev/waydeck/releases). **Arch Linux, SteamOS, and CachyOS are first-class targets** — every release is built and verified on these three first, and they can also install via the static Pacman repo or AUR. See [Distro Support](/guides/distro-support/) for details.
 
-- **Arch Linux**:
+- **Arch Linux / CachyOS** (native Pacman package):
   ```bash
   sudo pacman -U ./waydeck-*.pkg.tar.zst
+  ```
+- **SteamOS** (same Arch package; temporarily disable the read-only root first):
+  ```bash
+  sudo steamos-readonly disable
+  sudo pacman -U ./waydeck-*.pkg.tar.zst
+  sudo steamos-readonly enable
   ```
 - **Debian / Ubuntu**:
   ```bash
